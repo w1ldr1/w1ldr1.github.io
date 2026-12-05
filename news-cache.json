@@ -12,7 +12,7 @@
       "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
       "desc": "En solo cinco días, el PSOE ha “apuntalado la casa para que no se derrumbe” con un objetivo compartido: no repetir los errores de las últimas primarias fratricidas",
       "date": "Sat, 05 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/2I75XG4GSFD7BHOWZPNGSFYKAU.jpg?auth=6e5f292e69bfe4e750f5c4fcc00ec28dee703c7a84c2c4b447fd78ebb8062532"
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261205/1246526_140230_video_1800.mp4"
     },
     {
       "title": "Ione Belarra, la líder de Podemos fiel a Irene Montero",
@@ -71,6 +71,13 @@
       "imgUrl": null
     },
     {
+      "title": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
+      "link": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html",
+      "desc": "Fue detenido por las autoridades migratorias, que lo acusan de “hurto”, y ha sido liberado tras más de 20 días de encierro",
+      "date": "Sat, 05 Dec 2026 15:19:39 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/WDYKOXJKIJBZVFGV6FVIBDGFAI.jpg?auth=cd82060b792d5cf6db50f3718460bdd4cb8f64533e10b2b33ea5fcc4e359a11e"
+    },
+    {
       "title": "El alivio de Jordi Pujol ante una sentencia que exime a la familia de corrupción: “¿Así que estoy absuelto?”",
       "link": "https://elpais.com/espana/catalunya/2026-12-05/el-alivio-de-jordi-pujol-ante-una-sentencia-que-exime-a-la-familia-de-corrupcion-asi-que-estoy-absuelto.html",
       "desc": "El expresidente catalán, de 96 años, recibe con preocupación la condena al primogénito por delitos fiscales, pero se ve redimido: “Ahora puede morir tranquilo”",
@@ -125,14 +132,7 @@
       "desc": "El juez Pedraz tendrá que buscar hueco en el calendario para citar a Díez, Dolset y Cerdán y estos tiempos correrán a la par que el final del Gobierno en funciones",
       "date": "Fri, 04 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/IFZ6QWPRPRDFJK4GPMGAPT5XLY.jpg?auth=d984e8f46e8b7b5eac9f58340d7848477eb9ddcb1de25272d89606d1a8a73f2d"
-    },
-    {
-      "title": "La federación de periodistas critica que la UCO exponga fuentes y datos de profesionales de la prensa en sus informes",
-      "link": "https://elpais.com/espana/2026-12-04/la-federacion-de-periodistas-critica-que-la-uco-exponga-fuentes-y-datos-de-profesionales-de-la-prensa-en-sus-informes.html",
-      "desc": "La FAPE insta al juez Pedraz a que adopte medidas para proteger a los periodistas y sus informantes",
-      "date": "Fri, 04 Dec 2026 20:02:44 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/6GLXQZUIXFEIZK7P63BVIFHVLA.jpg?auth=efaec5c19680d28b4a9d3f8f7409c0151da79c0b46626a7c66e76cbb5d887650"
     }
   ],
-  "fetchedAt": 1796466632083
+  "fetchedAt": 1796497693094
 }
