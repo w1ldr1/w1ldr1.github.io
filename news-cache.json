@@ -1,25 +1,39 @@
 {
   "items": [
     {
-      "title": "El PSOE busca una tregua en la era del ‘postsanchismo’",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
-      "desc": "Los socialistas afrontan la primera cita decisiva sin Sánchez en un comité federal que elegirá a la gestora que presidirá Armengol. El compromiso de los líderes territoriales es aplazar el debate sobre la fecha del congreso que elegirá al futuro líder antes o después de las elecciones de mayo",
-      "date": "Sat, 05 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://www.youtube.com/watch?v=DuWxKoOrdZ8"
-    },
-    {
-      "title": "Armengol espanta los fantasmas de la gestora de 2017",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
-      "desc": "En solo cinco días, el PSOE ha “apuntalado la casa para que no se derrumbe” con un objetivo compartido: no repetir los errores de las últimas primarias fratricidas",
-      "date": "Sat, 05 Dec 2026 04:30:01 GMT",
+      "title": "El PSOE inicia su rearme con una imagen de armonía alrededor de Armengol",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-06/el-psoe-inicia-su-rearme-con-una-imagen-de-armonia-alrededor-de-armengol.html",
+      "desc": "Los socialistas se reencuentran en un comité federal de unidad en el que aplazan las tensiones que surgirán por la fecha del proceso orgánico para elegir al sucesor de Sánchez",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261205/1246526_140230_video_1800.mp4"
     },
     {
-      "title": "Ione Belarra, la líder de Podemos fiel a Irene Montero",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
-      "desc": "La secretaria general completa más cinco años al frente de la organización con una estrategia que ha acabado por dilapidar el legado del partido",
-      "date": "Sat, 05 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261204/1246150_131310_video_1800.mp4"
+      "title": "Los líderes territoriales cumplen el pacto de no abrir en el comité federal el debate sobre la fecha del congreso",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-lideres-territoriales-cumplen-el-pacto-de-no-abrir-en-el-comite-federal-el-debate-sobre-la-fecha-del-congreso.html",
+      "desc": "Óscar López fue el único que se desmarcó a las puertas del cónclave. Los socialistas aprobarán en otro comité federal en las próximas semanas la decisión de adelantarlo o posponerlo hasta después de las elecciones de mayo",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261205/1246526_140230_video_1800.mp4"
+    },
+    {
+      "title": "El PSOE se revuelve contra la UCO: “Quieren destruirnos. Pero tenemos 150 años”",
+      "link": "https://elpais.com/espana/2026-12-06/el-psoe-se-revuelve-contra-la-uco-quieren-destruirnos-pero-tenemos-150-anos.html",
+      "desc": "Sánchez tiene previsto ir al Consejo de Estado y, por tanto, mantener el aforamiento, lo que le llevaría al Supremo. El PSOE cree que es un intento de acabar con la oposición",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244149_110006_video_1800.mp4"
+    },
+    {
+      "title": "Cacería contra Pedro Sánchez",
+      "link": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
+      "desc": "A eso apuestan: borrar a la persona, exterminar su legado, crueldad, bazofia moral",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/ZUAETJCYUFHGZDR542KBQJEKRQ.jpg?auth=9f6e36b3dd429167ec2438c480365f2cb648235eae530df3c30b873e6aa74fec"
+    },
+    {
+      "title": "Los dilemas del PSOE",
+      "link": "https://elpais.com/opinion/2026-12-06/los-dilemas-del-psoe.html",
+      "desc": "El desafío de los socialistas españoles, como el de otros partidos socialdemócratas, es que deben presentarse como algo más que el antídoto frente a la ultraderecha",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/473A7KZ7KVBWRHILNLVNGKEEU4.jpg?auth=c2908c93085c3fc36c4d2ccaaf525adf2dfdc2bfaa17523a7f3fa9f0c0a43396"
     },
     {
       "title": "El debate de los vicepresidentes",
@@ -43,96 +57,82 @@
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
     },
     {
-      "title": "Dos hombres y un elefante en la habitación",
-      "link": "https://elpais.com/opinion/2026-11-19/dos-hombres-y-un-elefante-en-la-habitacion.html",
-      "desc": "Feijóo sacó a Puigdemont en el bloque de vivienda, junto a Jéssica. Sánchez no contestó, pero mencionaba una y otra vez a Abascal",
-      "date": "Thu, 19 Nov 2026 23:32:55 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/FM7CNYCQ7BC3VAWVY6CG7SGM54.jpg?auth=4b7a79d6206136d1cd0a1ca2fe980dda99b228d75d09c289f2da71f4a4dceef3"
+      "title": "Los tres testimonios del ‘caso Leire Díez’ que marcarán el futuro de Sánchez: “Es estupendo saber que nos van a citar a declarar tras un año de bulos”",
+      "link": "https://elpais.com/espana/2026-12-06/los-tres-testimonios-del-caso-leire-diez-que-marcaran-el-futuro-de-sanchez-es-estupendo-saber-que-nos-van-a-citar-a-declarar-tras-un-ano-de-bulos.html",
+      "desc": "La Fiscalía y el juez Pedraz quieren interrogar a la exmilitante socialista, al empresario Pérez Dolset y a Cerdán, ex secretario de Organización del PSOE, antes de valorar la imputación del líder socialista",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/WS7KOROYHREJ3C4WVNWEPB4DWU.jpg?auth=a4ce8855301eb235d311f5be554cd7237d28cf7b3abf1d9b9ca751538644a22d"
     },
     {
-      "title": "Feijóo sorprende ante un Sánchez incómodo",
-      "link": "https://elpais.com/opinion/2026-11-19/feijoo-sorprende-ante-un-sanchez-incomodo.html",
-      "desc": "El candidato socialista quizás ha subestimado al líder del PP, que ha mostrado mucha más solvencia pugilística, agilidad verbal y rotundidad argumental",
-      "date": "Thu, 19 Nov 2026 23:23:48 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261119/1239911_223904_video_1800.mp4"
+      "title": "Los límites del PP ante Vox: violencia machista, ayudas por arraigo y estabilidad del Gobierno",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-limites-del-pp-ante-vox-violencia-machista-ayudas-por-arraigo-y-estabilidad-del-gobierno.html",
+      "desc": "El PP contempla que Abascal quiera quedarse fuera del Ejecutivo aunque haya ministros de Vox y que pida para su partido la cartera de Defensa",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261203/1245602_100131_video_1800.mp4"
     },
     {
-      "title": "Los informes policiales: entre la hipótesis y la elucubración",
-      "link": "https://elpais.com/espana/2026-12-05/los-informes-policiales-entre-la-hipotesis-y-la-elucubracion.html",
-      "desc": "La misión de la policía es encontrar las piezas del puzle, mientras que jueces y fiscales deben armar ese puzle",
-      "date": "Sat, 05 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/WZPJJ4H7JFBBPERPA7UQEZTLMQ.JPG?auth=e0c916b26695e222e60da28a09085e91ddaf93f65becdbaa2dcb7d8d12a56108"
+      "title": "El enfrentamiento de Vox con la CEOE dificulta la negociación del nuevo gobierno con el PP",
+      "link": "https://elpais.com/espana/2026-12-06/el-enfrentamiento-de-vox-con-la-ceoe-dificulta-la-negociacion-del-nuevo-gobierno-con-el-pp.html",
+      "desc": "El partido ultra prepara un Plan de Retorno Voluntario con estímulos y medidas de presión para la ‘remigración’ de inmigrantes",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/TQW42AKCNS6Y6PZMKTZMTVKKIM.jpg?auth=10dee4c87b331a79ad99b64f73ca072fed15201dfe226f56fd7d99f292336111"
     },
     {
-      "title": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
-      "desc": "Los datos por sección censal muestran que la participación creció incluso donde ya era alta y que la derecha aprovechó mejor ese aumento",
-      "date": "Sat, 05 Dec 2026 04:30:01 GMT",
+      "title": "La derecha y España, de imperio a gestoría",
+      "link": "https://elpais.com/espana/2026-12-06/la-derecha-y-espana-de-imperio-a-gestoria.html",
+      "desc": "Ganar las elecciones prometiendo “gestión” tiene que ver con la gris percepción que los españoles tienen de sí mismos",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/XQWSZIK54JBGBOUYISGHBEE72Y.jpg?auth=9117af9c3ea38a1755b7152f61665a6f60469ad654e70275a32b352c0c426b5c"
+    },
+    {
+      "title": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
+      "link": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html",
+      "desc": "La derecha creció sobre todo en barrios humildes y de izquierdas. La empujaron los abstencionistas y los votantes de PSOE y Sumar que cambiaron de bloque. Uno de cada cinco fugados sigue declarándose de izquierdas: quería cambiar de Gobierno, no de ideología",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
       "imgUrl": null
     },
     {
-      "title": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
-      "link": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html",
-      "desc": "Fue detenido por las autoridades migratorias, que lo acusan de “hurto”, y ha sido liberado tras más de 20 días de encierro",
-      "date": "Sat, 05 Dec 2026 15:19:39 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/WDYKOXJKIJBZVFGV6FVIBDGFAI.jpg?auth=cd82060b792d5cf6db50f3718460bdd4cb8f64533e10b2b33ea5fcc4e359a11e"
+      "title": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html",
+      "desc": "Galdakao, una localidad que vota de forma semejante al resto del País Vasco, refleja el mensaje contundente de rechazo a PP y VOX del 29-N",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/FHY5ARUDT5EJFLXITAL6PH22HU.jpg?auth=fab323db1f87667385873010d91a7ea3ba05ddbade675d2736a1f23e79044b24"
     },
     {
-      "title": "El alivio de Jordi Pujol ante una sentencia que exime a la familia de corrupción: “¿Así que estoy absuelto?”",
-      "link": "https://elpais.com/espana/catalunya/2026-12-05/el-alivio-de-jordi-pujol-ante-una-sentencia-que-exime-a-la-familia-de-corrupcion-asi-que-estoy-absuelto.html",
-      "desc": "El expresidente catalán, de 96 años, recibe con preocupación la condena al primogénito por delitos fiscales, pero se ve redimido: “Ahora puede morir tranquilo”",
+      "title": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
+      "link": "https://elpais.com/us/2026-12-06/franco-esta-ahora-sonriendo-por-que-el-universo-maga-celebra-la-victoria-conservadora-en-espana-con-alabanzas-al-dictador.html",
+      "desc": "Ideólogos trumpistas ensalzan al militar como salvador de los valores occidentales y cristianos frente a la amenaza comunista y pintan una imagen idealizada de la España de posguerra",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb"
+    },
+    {
+      "title": "El responsable del organismo de ciberseguridad del CNI: “La red eléctrica, el control de aguas y cualquier servicio pueden ser atacados”",
+      "link": "https://elpais.com/espana/2026-12-06/el-responsable-del-organismo-de-ciberseguridad-del-cni-la-red-electrica-el-control-de-aguas-y-cualquier-servicio-pueden-ser-atacados.html",
+      "desc": "Javier Candau, al frente del Centro Criptológico Nacional (CCN), pide a las empresas un cambio de mentalidad para combatir las nuevas amenazas del ciberespacio",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/2N2RZ5T7X5CQ5A2Q4UPI7FHXSE.jpg?auth=5806c4ad504ef12c78bfc84c3f21ba24ae12ca7289657e73c1ac96f5ccfd419e"
+    },
+    {
+      "title": "Memorias de un carcelero: las drogas, los vis a vis y los psicópatas que vuelven a la calle",
+      "link": "https://elpais.com/espana/galicia/2026-12-06/memorias-de-un-carcelero-las-drogas-los-vis-a-vis-y-los-psicopatas-que-vuelven-a-la-calle.html",
+      "desc": "Un funcionario de prisiones retirado, que convivió con narcos, mafiosos, etarras y yihadistas, disecciona el sistema penitenciario en ‘Entalegado’",
+      "date": "Sun, 06 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/75EMQH77OFBOVEV2NPS46HWUHU.JPG?auth=74820f9122ffe9c8a0424e4819269228470a48363f6069389b4dcf406fdf5d85"
+    },
+    {
+      "title": "El PSOE busca una tregua en la era del ‘postsanchismo’",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
+      "desc": "Los socialistas afrontan la primera cita decisiva sin Sánchez en un comité federal que elegirá a la gestora que presidirá Armengol. El compromiso de los líderes territoriales es aplazar el debate sobre la fecha del congreso que elegirá al futuro líder antes o después de las elecciones de mayo",
       "date": "Sat, 05 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/FFLP65S6PVJXBLS5JSLOJU32GM.jpg?auth=1433a5451cc623d082c32cfca725246b01dc632570820e279b58c1b269cc9669"
+      "imgUrl": "https://www.youtube.com/watch?v=DuWxKoOrdZ8"
     },
     {
-      "title": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
-      "desc": "El comité federal ratificará este sábado la dirección interina con figuras como Adriana Lastra, Antonio Rodríguez Osuna y una decena de vicesecretarias y secretarios de organización autonómicos",
-      "date": "Fri, 04 Dec 2026 11:48:40 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261204/1246242_155622_video_1800.mp4"
-    },
-    {
-      "title": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
-      "desc": "Feijóo y Abascal acuerdan un mando único comunicativo y ocultar la identidad de los negociadores. No se informará de las reuniones, solo del contenido pactado. El proceso durará de cuatro a seis semanas",
-      "date": "Fri, 04 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/WIEQDC7R7JFMDFDXAOTZKZVJPI.jpg?auth=7c4e306e475fa502d6bea1af6c65afe98a88e0e85c8f78209b8188f4755460ca"
-    },
-    {
-      "title": "La Fiscalía del Supremo pide archivar la querella por falso testimonio contra Mazón: “Las posibles faltas a la verdad no tendrían entidad penal”",
-      "link": "https://elpais.com/espana/comunidad-valenciana/2026-12-05/la-fiscalia-del-supremo-pide-archivar-la-querella-por-falso-testimonio-contra-mazon-las-posibles-faltas-a-la-verdad-no-tendrian-entidad-penal.html",
-      "desc": "El ministerio público no es partidario de admitir a trámite la denuncia de los socialistas por la comparecencia del expresidente valenciano en el Congreso",
-      "date": "Sat, 05 Dec 2026 14:11:28 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/T5ZQUTUBDZB3VHNM2VSAGQZMPI.jpg?auth=be39f0aa1e3ac03a604b36da0c758dbbede2b55b4f176a3120acc614a81fec17"
-    },
-    {
-      "title": "Droga impregnada en folios, 28 intoxicados en celdas y un móvil en la cárcel: así operaba la red del ‘hacker’ Alcasec",
-      "link": "https://elpais.com/espana/2026-12-04/droga-impregnada-en-folios-28-intoxicados-en-celdas-y-un-movil-en-la-carcel-asi-operaba-la-red-del-hacker-alcasec.html",
-      "desc": "El colaborador de ‘El hormiguero’ Anas Andaloussi no participaba en la organización criminal, pero ayudó a Alcasec a falsificar un documento para hacerse pareja de hecho con una chica y lograr una comunicación íntima en la prisión",
-      "date": "Fri, 04 Dec 2026 19:00:08 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261204/1246280_164907_video_1800.mp4"
-    },
-    {
-      "title": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
-      "desc": "La secretaria general no se presentará como candidata a la Comunidad de Madrid. La debacle del 29-N y la renuncia de Irene Montero fuerzan al partido a un proceso de “reflexión y reorganización”",
-      "date": "Fri, 04 Dec 2026 18:40:03 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261204/1246150_131310_video_1800.mp4"
-    },
-    {
-      "title": "Muere el piloto de una avioneta tras despegar del aeródromo oscense de Benabarre",
-      "link": "https://elpais.com/espana/2026-12-05/muere-el-piloto-de-una-avioneta-tras-despegar-del-aerodromo-oscense-de-benabarre.html",
-      "desc": "La zona presentaba niebla densa y la Guardia Civil ha precisado del uso de drones para localizar el aparato",
-      "date": "Sat, 05 Dec 2026 20:24:07 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/3BAV6RAVF5BE7BW6RSENWDTXJE.jpeg?auth=62bf414d9a6ce096dbabd0b89a6a5ce4226244a564128ee410298e7cc737b055"
-    },
-    {
-      "title": "La Fiscalía abre una investigación tras la denuncia contra el PP por los pagos de ‘Okdiario’ a la defensa de Koldo García",
-      "link": "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html",
-      "desc": "El ministerio público inicia unas pesquisas después de que el exasesor de Ábalos afirmase que los populares le prometieron un millón de euros por arremeter contra el Gobierno de Sánchez",
-      "date": "Fri, 04 Dec 2026 13:49:49 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/VK5TDQWPQRHRXASYJUSN32GCWE.jpg?auth=60318bd8e01b7930208dab8c293333b73c4cb68604f411efd513d6640068e525"
+      "title": "Armengol espanta los fantasmas de la gestora de 2017",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
+      "desc": "En solo cinco días, el PSOE ha “apuntalado la casa para que no se derrumbe” con un objetivo compartido: no repetir los errores de las últimas primarias fratricidas",
+      "date": "Sat, 05 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261205/1246526_140230_video_1800.mp4"
     }
   ],
-  "fetchedAt": 1796519197388
+  "fetchedAt": 1796548661371
 }
