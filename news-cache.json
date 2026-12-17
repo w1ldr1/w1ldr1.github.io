@@ -57,9 +57,23 @@
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
     },
     {
+      "title": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
+      "link": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+      "desc": "El empresario, que reclama que se eliminen de la causa sus conversaciones con tres abogados, afirma que fue “inexacto” cuando dijo a un periodista que entraba en La Moncloa",
+      "date": "Thu, 17 Dec 2026 14:30:22 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/BYVD6K32PNEH3LYK3Z6YAI3XBU.JPG?auth=c33c0fadce1d74778a7566fd13aeb9c75429254959e18722656107da603a394e"
+    },
+    {
+      "title": "Canal Sur quitó el fallo de Feijóo en una entrevista por indicación en el plató del jefe de prensa de Moreno Bonilla",
+      "link": "https://elpais.com/espana/2026-12-17/video-el-director-de-comunicacion-de-la-junta-de-intervino-durante-la-entrevista-de-feijoo-en-canal-sur-para-corregir-la-respuesta-de-barbate.html",
+      "desc": "EL PAÍS accede al vídeo en el que el líder del PP corrige la respuesta en la que habló de “Barbastro” cuando se refería a los guardias civiles que murieron en Barbate",
+      "date": "Thu, 17 Dec 2026 14:15:24 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261217/1250668_132642_video_1800.mp4"
+    },
+    {
       "title": "Borrell anticipa el quebradero de cabeza de Feijóo si gobierna con Vox: “Renacionalizar Europa se come mal con ser europeísta”",
       "link": "https://elpais.com/espana/elecciones-generales/2026-12-17/borrell-anticipa-el-quebradero-de-cabeza-de-feijoo-si-gobierna-con-vox-renacionalizar-europa-se-come-mal-con-ser-europeista.html",
-      "desc": "El exjefe de la diplomacia europea acusa a Puigdemont de “tiranía moral” contra Sánchez tras haber sido “rescatado con la amnistía”",
+      "desc": "El exjefe de la diplomacia europea acusa a Puigdemont de “villanía moral” contra Sánchez tras haber sido “rescatado con la amnistía”",
       "date": "Thu, 17 Dec 2026 10:57:37 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/CQLJCUJP35NWBHPOASWJJV2R24.jpg?auth=37aab815e537f9741a02eb612b8800172fd7eab275179c5495711d935d82a438"
     },
@@ -118,21 +132,7 @@
       "desc": "En el adiós al presidente español se proyectó un vídeo con imágenes de sus intervenciones a lo largo de estos años",
       "date": "Thu, 17 Dec 2026 08:20:52 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261217/1250574_094646_video_1800.mp4"
-    },
-    {
-      "title": "Joaquín Almunia: “La fecha del congreso debe ser la mejor para el PSOE, no para un dirigente municipal o autonómico”",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-17/joaquin-almunia-sanchez-ha-hecho-politicas-con-los-principios-y-valores-que-tuvimos-en-los-ochenta-y-noventa.html",
-      "desc": "El exministro defiende los proyectos y propuestas aprobadas por el Gobierno de coalición en sus más de ocho años de ejercicio y ve “impensable” que el PP se una a “quienes quieren destruir Europa desde dentro”",
-      "date": "Thu, 17 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261216/1250384_181434_video_1800.mp4"
-    },
-    {
-      "title": "De ‘Gürtel’ a Kitchen: Mariano Rajoy declaró tres veces por la corrupción de su Gobierno y de su partido eludiendo la imputación",
-      "link": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
-      "desc": "El exministro del Interior Jorge Fernández Díaz, condenado a 12 años de cárcel, nunca apuntó directamente al expresidente popular a pesar de que en la sentencia su figura sobrevuela continuamente",
-      "date": "Thu, 17 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261216/1250230_121824_video_1800.mp4"
     }
   ],
-  "fetchedAt": 1797521979033
+  "fetchedAt": 1797538950841
 }
