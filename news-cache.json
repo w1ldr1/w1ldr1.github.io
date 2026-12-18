@@ -1,25 +1,25 @@
 {
   "items": [
     {
+      "title": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+      "link": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
+      "desc": "Los textos incluyen información sobre el marco financiero plurianual europeo, los acuerdos sobre Gibraltar o Ceuta",
+      "date": "Fri, 18 Dec 2026 18:08:39 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/R27CTIYZGNBZXFDVG4ILIQRTHU.jpg?auth=224b009417b6061d75d5baf997820eec6fb8d9ac2d6ee41cd8ad4a903489353d"
+    },
+    {
+      "title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
+      "link": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+      "desc": "La UDEF no pudo descargar el correo electrónico del antiguo asesor de Vox porque está aforado",
+      "date": "Fri, 18 Dec 2026 19:36:20 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/EKTMDJ2JOBHTPHEWPC4DC3QISU.JPG?auth=8102a07493fd434cc8ef6834f018142cd9b5ec5ed9ed03d61eb217c240656466"
+    },
+    {
       "title": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
       "link": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
       "desc": "El parlamentario asegura que tiene una “relación mercantil” con el grupo ultra en Bruselas, pero figura como asistente personal en el registro de la Eurocámara",
       "date": "Fri, 18 Dec 2026 10:14:53 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/HBOPH4IPX5DDNO3DXWTXKR45HE.jpg?auth=9bad2a6082bcfafa2d7cfe13f9e16cfd0b61d4e1ebc63ebe5d6bc33f97f5c031"
-    },
-    {
-      "title": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
-      "link": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
-      "desc": "La investigación, en la que todavía no hay formalmente ninguna persona imputada, se inició hace un año",
-      "date": "Fri, 18 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261218/1251004_074426_video_1800.mp4"
-    },
-    {
-      "title": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”",
-      "link": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html",
-      "desc": "Aina Calvo ha explicado que la situación era “gestionable”, de acuerdo al equipo que la estaba informando, y que mantuvo en todo momento a Marlaska informado",
-      "date": "Fri, 18 Dec 2026 12:21:22 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/BUNNIO4SMFJSRHPNKKGIEA4RN4.jpg?auth=d93014d3753478561535db0b2ff678f57bb98716c100d1eabef116f649f41677"
     },
     {
       "title": "Cacería contra Pedro Sánchez",
@@ -55,6 +55,20 @@
       "desc": "El debate de los cuatro candidatos ha sido un momento de apogeo de la España de los bloques",
       "date": "Thu, 26 Nov 2026 23:10:57 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
+    },
+    {
+      "title": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
+      "link": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
+      "desc": "La investigación, en la que todavía no hay formalmente ninguna persona imputada, se inició hace un año",
+      "date": "Fri, 18 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261218/1251004_074426_video_1800.mp4"
+    },
+    {
+      "title": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”",
+      "link": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html",
+      "desc": "Aina Calvo ha explicado que la situación era “gestionable”, de acuerdo al equipo que la estaba informando, y que mantuvo en todo momento a Marlaska informado",
+      "date": "Fri, 18 Dec 2026 16:49:13 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/BUNNIO4SMFJSRHPNKKGIEA4RN4.jpg?auth=d93014d3753478561535db0b2ff678f57bb98716c100d1eabef116f649f41677"
     },
     {
       "title": "El PP aísla su negociación con Vox de la investigación del ‘caso Buxadé’",
@@ -106,33 +120,19 @@
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/LEXUHFKD7RAEZLAUEQ2P4A545M.jpg?auth=843d2ba43e35afa8e79cda0a80b90e5c6257f0526e02603954cf417ff9e0d21c"
     },
     {
-      "title": "La Junta Electoral revoca la retirada de las menciones a Vox de una exposición sobre “narrativas extremistas”",
-      "link": "https://elpais.com/espana/2026-12-18/la-junta-electoral-revoca-la-retirada-de-las-menciones-a-vox-de-una-exposicion-sobre-narrativas-extremistas.html",
-      "desc": "La JEC estima que la muestra, situada en la Universidad de Almería, tiene como objetivo “la investigación y divulgación científica”, no la “propaganda electoral”",
-      "date": "Fri, 18 Dec 2026 12:33:51 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/OW7GLCXK7BDDDOCP2UGA4BQN74.jpg?auth=dab911ed1ce541eb9b091e8a8ea31537fe1ca13b2006b7d7df639ac4504652c9"
+      "title": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
+      "desc": "Los votos de socialistas y Frente Amplio (127) son suficientes para lograr esa cuota progresista en el órgano de dirección de la Cámara. Las izquierdas abogan por dar entrada a al menos un representante que refleje la “pluralidad” del hemiciclo",
+      "date": "Fri, 18 Dec 2026 15:40:24 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/N6W5GYB33VEUBHDNVU4BJAT4EQ.jpg?auth=edf1adb33ec7d3d10164d308b9bafd7088ff7863a78813a68cb0585d4a06f6a6"
     },
     {
-      "title": "La Fiscalía Europea pone bajo lupa a los asistentes de Vox que paga la Eurocámara",
-      "link": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html",
-      "desc": "Entre los 29 asesores figuran un historiador revisionista del Holocausto y una ayudante de Figaredo en la oficina económica del partido",
-      "date": "Thu, 17 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/C55NY2U74VJU3LUGVKJM7MVGUM.jpg?auth=d3f4ceda731d22413a4ac3166fee78f96fdd3170efc340d3edcc950bb546661f"
-    },
-    {
-      "title": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
-      "link": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
-      "desc": "Su solidez intelectual y el apoyo del lobby catalán le permitieron escalar en Vox pese a no ser fundador",
-      "date": "Thu, 17 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/6W3ALLXEZOCQEAVVJ46FMJWJNQ.jpg?auth=08e2650318d6a44efbe4f7d0606473a9b37a1a85bb73a5c9aa7fd9b6b9790990"
-    },
-    {
-      "title": "Confusión y larga espera en la calle Bambú, la sede de los carteles del “sentido común”",
-      "link": "https://elpais.com/espana/2026-12-17/confusion-y-larga-espera-en-la-calle-bambu-la-sede-de-los-carteles-del-sentido-comun.html",
-      "desc": "Mucha expectación mediática y algún repartidor de comida extraviado durante las 10 horas en las que la Policía ha estado en la sede del partido de extrema derecha",
-      "date": "Thu, 17 Dec 2026 20:03:46 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a"
+      "title": "El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años",
+      "link": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html",
+      "desc": "El partido ha recopilado datos de unas 5.000 sedes territoriales y asegura al magistrado del ‘caso Leire Díez’ que todo tiene “completa regularidad y trazabilidad”",
+      "date": "Fri, 18 Dec 2026 15:02:27 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/QJYB7IOQIZKW5LXBQSLEFHUHOA.jpg?auth=5703eb9f58f652e956694f42ec6334e04ebe174be8bacf639d6ddeaf62fe6048"
     }
   ],
-  "fetchedAt": 1797611884012
+  "fetchedAt": 1797627452925
 }
