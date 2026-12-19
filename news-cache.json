@@ -64,6 +64,13 @@
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/R27CTIYZGNBZXFDVG4ILIQRTHU.jpg?auth=224b009417b6061d75d5baf997820eec6fb8d9ac2d6ee41cd8ad4a903489353d"
     },
     {
+      "title": "El papa León XIV recibe en audiencia privada a Juan Carlos I",
+      "link": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
+      "desc": "Es la primera vez que el rey emérito visita a un pontífice en 12 años y desde su abdicación en 2014. El Vaticano no distribuye imágenes en este tipo de encuentros",
+      "date": "Sat, 19 Dec 2026 14:51:43 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/A2NF3T3P4BEWRKO6F5RPF5APZI.jpg?auth=b8f8aaba320f96ccca12e3c4071bc2b2eea4e6646737ab8a32a10c96446a6bb0"
+    },
+    {
       "title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
       "link": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
       "desc": "La UDEF no pudo descargar el correo electrónico del antiguo asesor de Vox porque está aforado",
@@ -125,14 +132,7 @@
       "desc": "La incertidumbre y la angustia se extienden entre quienes ya obtuvieron la nacionalidad española y los miles de descendientes que todavía esperan una resolución sobre sus solicitudes",
       "date": "Fri, 18 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/QCIKUY3FUBB4HLVTOIC2255CZM.jpg?auth=7ffbe3696b2ef7a155ac306cd4115e3e766489e73cdb92641e0141bd2b375107"
-    },
-    {
-      "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
-      "link": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
-      "desc": "El ministerio público investiga si el eurodiputado Jorge Buxadé cometió irregularidades en el uso de fondos comunitarios",
-      "date": "Thu, 17 Dec 2026 08:44:51 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261217/1250630_114357_video_1800.mp4"
     }
   ],
-  "fetchedAt": 1797680314287
+  "fetchedAt": 1797698448598
 }
