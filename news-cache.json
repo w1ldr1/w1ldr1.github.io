@@ -1,7 +1,14 @@
 {
   "items": [
     {
-      "title": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
+      "title": "El Gobierno indulta este lunes al ex fiscal general del Estado",
+      "link": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+      "desc": "La medida de gracia para Álvaro García Ortiz enfrenta de nuevo al PP con el Ejecutivo",
+      "date": "Sun, 20 Dec 2026 21:05:47 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/WQQV6X57ZRHQJM6E4RVCKXADAI.jpg?auth=e19ddbdc1fabacf43eb9d5734e7994c58632e0bf4b0d50ef04e2df809b1c463f"
+    },
+    {
+      "title": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
       "link": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
       "desc": "El Gobierno en funciones responde que han trasladado “exactamente” los documentos requeridos por sendos partidos y subraya que si han exigido información “que es de dominio público” no es su culpa",
       "date": "Sun, 20 Dec 2026 17:05:59 GMT",
@@ -13,13 +20,6 @@
       "desc": "El Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales",
       "date": "Sun, 20 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/JNVKR447GNBRBHEKA6KRMAASWE.jpg?auth=4b564d20a08b6de8bc00ae3f5eeeac728f5ac6888daa51ae098d546f1c23e058"
-    },
-    {
-      "title": "Orillar las emociones",
-      "link": "https://elpais.com/espana/2026-12-20/orillar-las-emociones.html",
-      "desc": "En el caso del ex fiscal general del Estado los efectos prácticos de la medida de gracia  son relativamente escasos y cuentan solo para una más rápida cancelación de antecedentes penales",
-      "date": "Sun, 20 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/MCQ6BS4QHVHQFK6QPSJB32BO4I.jpg?auth=91c6058af11fd76f1c644dc28bed20b86f39bbdeb1e4fae69ffa7fa249e13768"
     },
     {
       "title": "La nave del Estado cambia de tripulación",
@@ -55,6 +55,13 @@
       "desc": "Este debate a cuatro era, en realidad, un debate a dos en términos de ancho de banda ideológica",
       "date": "Thu, 26 Nov 2026 23:10:07 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
+    },
+    {
+      "title": "Orillar las emociones",
+      "link": "https://elpais.com/espana/2026-12-20/orillar-las-emociones.html",
+      "desc": "En el caso del ex fiscal general del Estado los efectos prácticos de la medida de gracia  son relativamente escasos y cuentan solo para una más rápida cancelación de antecedentes penales",
+      "date": "Sun, 20 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/MCQ6BS4QHVHQFK6QPSJB32BO4I.jpg?auth=91c6058af11fd76f1c644dc28bed20b86f39bbdeb1e4fae69ffa7fa249e13768"
     },
     {
       "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
@@ -125,14 +132,7 @@
       "desc": "Vecinos del pueblo donde cayó la Lotería critican la gestión y opacidad del comité que vendió papeletas de más y propició una quita entre los premiados",
       "date": "Sun, 20 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/WHHQBPJADBG7VOFDAT6ZBKONWQ.jpg?auth=c1e63cf272910edf2dfe2a79ac88263dc73f632d7014e298728f593b85de8be6"
-    },
-    {
-      "title": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-      "link": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
-      "desc": "Los dos partidos han incluido en sus acuerdos medidas sobre inmigración, género, memoria y educación a los que cada uno atribuía un alcance distinto. Ahora discrepan sobre el significado de la “remigración” que Abascal exige a Feijóo",
-      "date": "Sat, 19 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/BIHPRXG76VFQZITBN2EO7TNBR4.jpg?auth=e148499bb435716db5400bee11cbd032d444722df9a5e380e0db4764f0ef8ae4"
     }
   ],
-  "fetchedAt": 1797794898955
+  "fetchedAt": 1797806586044
 }
