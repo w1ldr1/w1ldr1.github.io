@@ -1,11 +1,18 @@
 {
   "items": [
     {
+      "title": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+      "link": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
+      "desc": "El actual presidente del Senado, Pedro Rollán, continuará al frente de la Cámara alta",
+      "date": "Tue, 22 Dec 2026 15:46:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/Q7HDTE3535EO5J4FH5QWVC427Q.jpg?auth=d2682b31fe5fc0463a13e12c63c87ebe6a7cdd056c7a9ee4695634862ac36c52"
+    },
+    {
       "title": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
       "link": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
       "desc": "El líder de Vox mantiene la incógnita sobre la entrada de la formación ultra en el futuro Gobierno",
       "date": "Tue, 22 Dec 2026 13:06:05 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/VYY7STAVKZDHXK4VLS3OYGMMRI.jpg?auth=c3df06cbe5158731d278664de4b6084f83f83f35398641e1afcb3d47539867f2"
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261222/1252330_161704_video_1800.mp4"
     },
     {
       "title": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
@@ -13,13 +20,6 @@
       "desc": "Vivas asegura que su pacto presupuestario no dañará la convivencia en una ciudad multicultural que declaró a Abascal persona ‘non grata’ tras el primer salto masivo",
       "date": "Tue, 22 Dec 2026 08:33:55 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/3OET4JHESFF5ZHIRP2UJVKFT3E.jpg?auth=f205449a7caa4a882dd91456a796d86bf24295682c747bac8e71ffc30d84b04d"
-    },
-    {
-      "title": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
-      "link": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
-      "desc": "El órgano de garantías ha admitido a trámite un recurso interpuesto por el presidente del Gobierno que supone la paralización automática de algunos artículos",
-      "date": "Tue, 22 Dec 2026 12:50:44 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/VWXKVUF5UFFKHML7LPI7PDJXSY.JPG?auth=f4643bd5d5d6f35987031c653c77a2acb9f3c481e1ec6b84f1e04d5b5c65d078"
     },
     {
       "title": "La nave del Estado cambia de tripulación",
@@ -55,6 +55,20 @@
       "desc": "Este debate a cuatro era, en realidad, un debate a dos en términos de ancho de banda ideológica",
       "date": "Thu, 26 Nov 2026 23:10:07 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
+    },
+    {
+      "title": "Armengol pide realizar una oposición ejemplar frente al perfil “radical” del PP con Álvarez de Toledo",
+      "link": "https://elpais.com/espana/2026-12-22/armengol-pide-realizar-una-oposicion-ejemplar-frente-al-perfil-radical-del-pp-con-alvarez-de-toledo.html",
+      "desc": "La gestora aprueba la organización de una convención municipal y otra autonómica con la vista puesta en las elecciones de mayo",
+      "date": "Tue, 22 Dec 2026 19:37:58 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261222/1252396_202307_video_1800.mp4"
+    },
+    {
+      "title": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
+      "link": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
+      "desc": "El órgano de garantías ha admitido a trámite un recurso interpuesto por el presidente del Gobierno que supone la paralización automática de algunos artículos",
+      "date": "Tue, 22 Dec 2026 12:50:44 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/VWXKVUF5UFFKHML7LPI7PDJXSY.JPG?auth=f4643bd5d5d6f35987031c653c77a2acb9f3c481e1ec6b84f1e04d5b5c65d078"
     },
     {
       "title": "La jueza que investiga la entrada masiva en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez",
@@ -118,21 +132,7 @@
       "desc": "Vox califica de “tomadura de pelo” la decisión, mientras que desde Frente Amplio consideran que “contribuye a restituir la dignidad” de García Ortiz",
       "date": "Mon, 21 Dec 2026 13:28:58 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/KSQBN5QMFVNJLD53DYOX3GG5MQ.jpg?auth=234bddb3d2dd526724645a1af462dafbb216ddfa5c7a61f891faaddb38ece4c6"
-    },
-    {
-      "title": "Las asociaciones de fiscales y jueces discrepan sobre el indulto a García Ortiz",
-      "link": "https://elpais.com/espana/2026-12-21/las-asociaciones-de-fiscales-y-jueces-discrepan-sobre-el-indulto-a-garcia-ortiz.html",
-      "desc": "La mayoritaria AF pide cerrar “una etapa de descrédito a la justicia”, dos entidades de jueces cuestionan la Ley del Indulto y los jueces progresistas confían en que la medida repare “la profunda fractura” que ocasionó la condena",
-      "date": "Mon, 21 Dec 2026 13:45:43 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/5SFTVR62JRGNRD3ZZQVIX2AHSM.jpg?auth=8d7fed94849b513192ccb305f0cbd5f9b9f638a4ea37e97c4922125c0c72efe2"
-    },
-    {
-      "title": "El Constitucional descarta una resolución rápida del recurso de amparo del ex fiscal general del Estado",
-      "link": "https://elpais.com/espana/2026-12-21/el-constitucional-descarta-una-resolucion-rapida-del-recurso-de-amparo-del-ex-fiscal-general-del-estado.html",
-      "desc": "La complejidad del asunto y la posibilidad de que las partes pidan apartar a magistrados de la deliberación demorarán el procedimiento durante meses, según fuentes del tribunal",
-      "date": "Mon, 21 Dec 2026 08:05:38 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/MCQ6BS4QHVHQFK6QPSJB32BO4I.jpg?auth=91c6058af11fd76f1c644dc28bed20b86f39bbdeb1e4fae69ffa7fa249e13768"
     }
   ],
-  "fetchedAt": 1797953863158
+  "fetchedAt": 1797974130069
 }
