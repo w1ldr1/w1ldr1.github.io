@@ -57,9 +57,16 @@
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
     },
     {
-      "title": "La Guardia Civil atribuye a una veterana ONG propalestina valenciana el desvío de fondos para la financiación de Hamás",
+      "title": "Un discurso que pone el énfasis en el “todos”",
+      "link": "https://elpais.com/espana/2026-12-24/un-discurso-que-pone-el-enfasis-en-el-todos.html",
+      "desc": "El Rey hace equilibrios en su mensaje de Navidad entre el gobierno saliente y el que está por llegar",
+      "date": "Thu, 24 Dec 2026 20:12:41 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253114_201709_video_1800.mp4"
+    },
+    {
+      "title": "La Guardia Civil atribuye a una veterana ONG propalestina de Valencia el desvío de fondos a Hamás",
       "link": "https://elpais.com/espana/2026-12-24/la-guardia-civil-atribuye-a-una-veterana-ong-propalestina-valenciana-el-desvio-de-fondos-para-la-financiacion-de-hamas.html",
-      "desc": "Han sido detenidos cuatro directivos por el supuesto envío de más de un millón de euros al año como ayuda humanitaria que luego iban en parte al brazo armado de la organización",
+      "desc": "Detenidos cuatro directivos acusados de camuflar como ayuda humanitaria dinero destinado al brazo armado de la organización",
       "date": "Thu, 24 Dec 2026 14:51:14 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/XJLDP56EKFNCTDAAYDKJAEPLUM.jpg?auth=da0368075cc7de34bf768a758e1662e89b4993512d5d4ef9842c490798239b14"
     },
@@ -89,7 +96,7 @@
       "link": "https://elpais.com/espana/andalucia/2026-12-24/un-hombre-muere-apunalado-tras-un-enfrentamiento-en-un-barrio-de-sevilla.html",
       "desc": "Los testigos relatan que la víctima se vio envuelta en la pelea de una pareja",
       "date": "Thu, 24 Dec 2026 10:16:47 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/F677UOE2ARDWJESU4O5SZT3BFU.jpg?auth=bc763cf24f0ef11fef20078880aaabe6920aff5317c72b318fccf10eccd410a2"
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/Y65I3O2PRBNUPCQK4RE5Q5VM6A.jpg?auth=045a667f7af014997d7c9fed3cb9b36761dbfd7ceeacb7f72c90c8b4925e88d3"
     },
     {
       "title": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
@@ -103,7 +110,7 @@
       "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
       "desc": "Los socialistas consideran “muy grave” que la mayoría del PP y Vox revierta el uso del catalán, gallego y euskera en las Cortes",
       "date": "Thu, 24 Dec 2026 11:46:06 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/GT2HALBB2FFRHEYONO2JGJRU7I.jpg?auth=8e5eac8a79db2dd5de6fe1a8283a8fa76875a49ce13429118e83444c6e8f03ff"
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261223/1252835_202422_video_1800.mp4"
     },
     {
       "title": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
@@ -125,14 +132,7 @@
       "desc": "Las fuerzas progresistas exhiben unidad y se coordinan para la votación de los miembros de la Mesa",
       "date": "Wed, 23 Dec 2026 16:56:12 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261223/1252655_131805_video_1800.mp4"
-    },
-    {
-      "title": "Vox pone a Pepa Millán como ‘número dos’ del Congreso y a Carlos H. Quero de portavoz",
-      "link": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
-      "desc": "Abascal coloca a dos de los jóvenes valores del partido en los puestos de máxima responsabilidad parlamentaria",
-      "date": "Wed, 23 Dec 2026 14:00:21 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261223/1252732_152202_video_1800.mp4"
     }
   ],
-  "fetchedAt": 1798127530334
+  "fetchedAt": 1798146382492
 }
