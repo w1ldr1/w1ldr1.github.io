@@ -8,11 +8,11 @@
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253123_210822_video_1800.mp4"
     },
     {
-      "title": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
-      "link": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
-      "desc": "Felipe VI  recibirá la próxima semana a los representantes de los partidos antes de proponer un candidato. Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones",
-      "date": "Fri, 25 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/FPLRPVPO3RMDZH4Y7IJVWJUQIQ.jpg?auth=885b78fa1e6a902ea0ea37df205091704da284a8e6d6ec7ddf06561760ac166e"
+      "title": "El PP y el PSOE cierran filas con el discurso del Rey",
+      "link": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+      "desc": "Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI, pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia de género. Las izquierdas cargan contra la “falsa equidistancia” del monarca",
+      "date": "Fri, 25 Dec 2026 14:37:56 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253114_201709_video_1800.mp4"
     },
     {
       "title": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
@@ -57,6 +57,13 @@
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
     },
     {
+      "title": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
+      "link": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
+      "desc": "Felipe VI  recibirá la próxima semana a los representantes de los partidos antes de proponer un candidato. Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones",
+      "date": "Fri, 25 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/UM4I3AQPO5AHTIZ6UFLBQXHDSE.jpg?auth=46184ea214a320373ee1602561d09a62c15f67dc9e0b89585d8c2a8099f26192"
+    },
+    {
       "title": "Un discurso que pone el énfasis en el “todos”",
       "link": "https://elpais.com/espana/2026-12-24/un-discurso-que-pone-el-enfasis-en-el-todos.html",
       "desc": "El Rey hace equilibrios en su mensaje de Navidad entre el gobierno saliente y el que está por llegar",
@@ -64,7 +71,7 @@
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253114_201709_video_1800.mp4"
     },
     {
-      "title": "Los socialistas ven “una despedida en diferido” de Montero su elección como vicepresidenta del Senado",
+      "title": "Los socialistas creen que la elección de Montero como vicepresidenta del Senado es “una despedida en diferido”",
       "link": "https://elpais.com/espana/2026-12-25/los-socialistas-ven-una-despedida-en-diferido-de-montero-su-eleccion-como-vicepresidenta-del-senado.html",
       "desc": "Ningún secretario provincial ha pedido la dimisión de la líder del PSOE andaluz, pero cuentan con que no se presentará al próximo congreso regional",
       "date": "Fri, 25 Dec 2026 04:30:01 GMT",
@@ -125,14 +132,7 @@
       "desc": "Juan Molina Sebastián se sumergió en el dolor crónico como quien cursa un máster en una materia que no es la suya, movido por el deseo de comprender una realidad que demasiadas veces pasa inadvertida",
       "date": "Thu, 24 Dec 2026 10:37:58 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/MJEDT2CDRJCTRA56PRLZXZTOMY.jpg?auth=84c0a1b7f9a687ac4487703c3fa77be8f8caf05bede049070493f2cb0da0500f"
-    },
-    {
-      "title": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
-      "link": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
-      "desc": "Los trabajos se han retrasado por el mal tiempo, y todavía habrá que vaciar el combustible de consumo propio del barco",
-      "date": "Thu, 24 Dec 2026 10:28:17 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/2CWS3S3AY5L6NKYATAM4YIWXOE.jpg?auth=8a4d3eb6fa89d8a0dfe1162e0a0913008b71fc4f1863e99f884a9dd24b181984"
     }
   ],
-  "fetchedAt": 1798188167191
+  "fetchedAt": 1798215537910
 }
