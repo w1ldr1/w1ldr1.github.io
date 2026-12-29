@@ -1,25 +1,25 @@
 {
   "items": [
     {
-      "title": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
-      "link": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
-      "desc": "Coalición Canaria espera la llamada de Feijóo para definir su posición ante la investidura y UPN le dará su respaldo",
-      "date": "Mon, 28 Dec 2026 19:43:54 GMT",
-      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261228/1253786_211457_video_1800.mp4"
+      "title": "El apoyo sin fisuras al ataque a Cuba distancia a Abascal de sus socios de la ultraderecha europea",
+      "link": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html",
+      "desc": "El líder de Vox se alinea con Milei y De la Espriella frente a Le Pen o Meloni",
+      "date": "Tue, 29 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/XBJ7N44XPNDXXNM554G7K7AFF4.jpg?auth=f8e062695c941ba4931e6722d647d5defd4671fcaf01e71d76335915b38816c3"
     },
     {
-      "title": "El PP se sitúa a la cola de los grandes partidos en transparencia con carencias en la información sobre sus finanzas",
-      "link": "https://elpais.com/espana/2026-12-28/el-pp-se-situa-a-la-cola-de-los-grandes-partidos-en-transparencia-con-carencias-en-la-informacion-sobre-sus-finanzas.html",
-      "desc": "El último informe del Consejo de Transparencia destaca que, de las seis formaciones analizadas, solo IU hace públicos los sueldos de sus dirigentes",
-      "date": "Mon, 28 Dec 2026 11:23:24 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/M5VV4CYV4JFWBEWACR34Y2KSLI.jpg?auth=c14456d624b66fc58a00dd9750a78a76f12e99bb1b1b96307832bb3b445e2e86"
+      "title": "Feijóo llega ante el Rey con la investidura encarrilada pero sin acuerdo de Gobierno con Vox",
+      "link": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
+      "desc": "Tras el previsible encargo de Felipe VI al líder del PP, Álvarez de Toledo deberá fijar el pleno de investidura, aunque no tiene que hacerlo de forma inmediata y puede dar más tiempo a la negociación",
+      "date": "Tue, 29 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/WWA5VTRVTFGJJHIDPBXPAYV2DQ.JPG?auth=23234366cec2e1773ae48d138eab045b2d0a52cbd08890fb9f575f6daafdb2bd"
     },
     {
-      "title": "La izquierda alternativa busca rumbo en plena digestión del golpe electoral",
-      "link": "https://elpais.com/espana/2026-12-28/la-izquierda-alternativa-busca-rumbo-en-plena-digestion-del-golpe-electoral.html",
-      "desc": "Sacudidas por el 29-N, las fuerzas de Frente Amplio encaran debates cruciales para su futuro, entre ellos sobre el desafío nacionalista, el posible exceso de “moralismo” y el mensaje para llegar a los “hombres heterosexuales”",
-      "date": "Mon, 28 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/PIJG5UDNCVFW3DLKTVY4N6WROM.jpg?auth=07c7c37fd6e68aaf422309201a2937e70eb9a2e5207de7d01eb29fc15581a346"
+      "title": "Un preso con trastornos psiquiátricos agrede a dos reclusos en 72 horas en la cárcel de Valdemoro",
+      "link": "https://elpais.com/espana/2026-12-29/un-preso-con-trastornos-psiquiatricos-agrede-a-dos-reclusos-en-72-horas-en-la-carcel-de-valdemoro.html",
+      "desc": "El interno no fue aislado tras el primer suceso por falta de médico que autorizara la sanción, según una denuncia sindical",
+      "date": "Tue, 29 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/SXULOOH2EFGCFEU44BKAOEQJHQ.JPG?auth=a0664e7247a5d2cf3b74efcf6122f2e35b1cf5dda0605e571563499fcdec1a36"
     },
     {
       "title": "La nave del Estado cambia de tripulación",
@@ -55,6 +55,27 @@
       "desc": "Este debate a cuatro era, en realidad, un debate a dos en términos de ancho de banda ideológica",
       "date": "Thu, 26 Nov 2026 23:10:07 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
+    },
+    {
+      "title": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
+      "link": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
+      "desc": "Coalición Canaria espera la llamada de Feijóo para definir su posición ante la investidura y UPN le dará su respaldo",
+      "date": "Mon, 28 Dec 2026 19:43:54 GMT",
+      "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261228/1253786_211457_video_1800.mp4"
+    },
+    {
+      "title": "El PP se sitúa a la cola de los grandes partidos en transparencia con carencias en la información sobre sus finanzas",
+      "link": "https://elpais.com/espana/2026-12-28/el-pp-se-situa-a-la-cola-de-los-grandes-partidos-en-transparencia-con-carencias-en-la-informacion-sobre-sus-finanzas.html",
+      "desc": "El último informe del Consejo de Transparencia destaca que, de las seis formaciones analizadas, solo IU hace públicos los sueldos de sus dirigentes",
+      "date": "Mon, 28 Dec 2026 11:23:24 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/M5VV4CYV4JFWBEWACR34Y2KSLI.jpg?auth=c14456d624b66fc58a00dd9750a78a76f12e99bb1b1b96307832bb3b445e2e86"
+    },
+    {
+      "title": "La izquierda alternativa busca rumbo en plena digestión del golpe electoral",
+      "link": "https://elpais.com/espana/2026-12-28/la-izquierda-alternativa-busca-rumbo-en-plena-digestion-del-golpe-electoral.html",
+      "desc": "Sacudidas por el 29-N, las fuerzas de Frente Amplio encaran debates cruciales para su futuro, entre ellos sobre el desafío nacionalista, el posible exceso de “moralismo” y el mensaje para llegar a los “hombres heterosexuales”",
+      "date": "Mon, 28 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/PIJG5UDNCVFW3DLKTVY4N6WROM.jpg?auth=07c7c37fd6e68aaf422309201a2937e70eb9a2e5207de7d01eb29fc15581a346"
     },
     {
       "title": "Vuelve el choque entre la derecha y el soberanismo",
@@ -111,28 +132,7 @@
       "desc": "Los socialistas se dan de margen hasta que pase la investidura de Feijóo para aclarar su calendario orgánico",
       "date": "Sun, 27 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/VYWRI2SC7FOXTMMYK3SHDHLMR4.jpg?auth=771e2ab3305c0d45bb31c49ecea63d1f64e510ea991932e34c7f68d797ee49d2"
-    },
-    {
-      "title": "El pinganillo de Cervantes",
-      "link": "https://elpais.com/espana/2026-12-27/el-pinganillo-de-cervantes.html",
-      "desc": "Ni el PSOE ni la derecha han promovido que se enseñen en los colegios de toda España algunas nociones básicas y sencillas de euskera, catalán y gallego",
-      "date": "Sun, 27 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/T7JAQBRTMBGBRIX4VEQXBF3YUA.jpg?auth=83eafa0be99e4debe93eac954751e62cf4bc1e30e4888bae92c6da35bd369472"
-    },
-    {
-      "title": "Puigdemont escoge una nueva guardia pretoriana para reprogramar a Junts",
-      "link": "https://elpais.com/espana/catalunya/2026-12-27/puigdemont-escoge-una-nueva-guardia-pretoriana-para-reprogramar-a-junts.html",
-      "desc": "El expresidente catalán ha renunciado al Parlament pero quiere permanecer como cabeza visible del partido para confrontar con Salvador Illa",
-      "date": "Sun, 27 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/AAL5OIHSGJCJPBWG6CBVV7674U.jpg?auth=6b85057180ff896477b7f9e6e417e37e75e6780fada3f885b0d5f326e632b1f1"
-    },
-    {
-      "title": "El presidente de la Audiencia Nacional: “Los jueces tenemos que tener una contención al hacer valoraciones políticas”",
-      "link": "https://elpais.com/espana/2026-12-27/el-presidente-de-la-audiencia-nacional-los-jueces-tenemos-que-tener-una-contencion-al-hacer-valoraciones-politicas.html",
-      "desc": "El magistrado Juan Manuel Fernández, en una entrevista en EL PAÍS, también lamenta las críticas del Ejecutivo: “Pone en duda la credibilidad del sistema judicial y eso es peligrosísimo”",
-      "date": "Sun, 27 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/D7G5QLDHAJCJ3FYVSBVOI4D3S4.jpg?auth=c24a7937bc9dfe40ab5abddb61cac0c96028e6543bf5651cecba9a47be5cd450"
     }
   ],
-  "fetchedAt": 1798512559085
+  "fetchedAt": 1798540402757
 }
