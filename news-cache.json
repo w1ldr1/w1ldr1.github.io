@@ -1,25 +1,25 @@
 {
   "items": [
     {
+      "title": "El juez Ignacio de Torres Guajardo, un karateka de cinturón negro al frente del juicio contra Begoña Gómez",
+      "link": "https://elpais.com/espana/2026-12-30/el-juez-ignacio-de-torres-guajardo-un-karateka-de-cinturon-negro-al-frente-del-juicio-contra-begona-gomez.html",
+      "desc": "El magistrado de la Audiencia de Madrid, de la asociación moderada Francisco de Vitoria, lleva más de 25 años en la carrera judicial y tiene una tesis doctoral sobre las víctimas de los delitos sexuales",
+      "date": "Wed, 30 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/MGTK2Z3MTNGC3HQLPP2OK73P6E.jpg?auth=a051f2c5b52214b39a9ac7979e6f4c720674d9ef9333a1c64ba25e4d68d44c29"
+    },
+    {
+      "title": "Esteban Beltrán, poeta y director de Amnistía Internacional: “El gobierno de PP y Vox puede significar un retroceso en derechos humanos”",
+      "link": "https://elpais.com/espana/2026-12-30/esteban-beltran-poeta-y-director-de-amnistia-internacional-el-gobierno-de-pp-y-vox-puede-significar-un-retroceso-en-derechos-humanos.html",
+      "desc": "En la ONG tienen mucho trabajo: abusos policiales en las protestas sociales, abusos militares en Ceuta, la emergencia habitacional o los cambios que traerá el nuevo ciclo político. “Estamos en un punto peligroso”, dice el activista",
+      "date": "Wed, 30 Dec 2026 04:30:01 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/VUTLDOFXPVAUFDEWTMBLOXWOUY.JPG?auth=5239f9384f3bd848532c6859ca73071e5348d841e30f72ced1a76dd2e58d223b"
+    },
+    {
       "title": "El Rey designa a Feijóo como candidato a la investidura",
       "link": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
       "desc": "La presidenta del Congreso convoca el Pleno para el 12 y 13 de enero. El líder del PP cuenta con 186 votos, diez más que la mayoría absoluta, tras el apoyo de Vox y UPN",
       "date": "Tue, 29 Dec 2026 13:44:01 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261229/1253987_144218_video_1800.mp4"
-    },
-    {
-      "title": "El Supremo rechaza el recurso de Vox y valida la victoria del PSOE en Melilla el 29-N",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html",
-      "desc": "La Sala de lo Contencioso descarta que un resultado contrario al esperado sea un indicio de ‘pucherazo’ electoral",
-      "date": "Tue, 29 Dec 2026 10:09:10 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a"
-    },
-    {
-      "title": "La ONG Caminando Fronteras denuncia que en 2026 han muerto 5.375 personas tratando de llegar a España",
-      "link": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html",
-      "desc": "La ruta hacia Canarias es la más mortífera, con 3.893 víctimas, la mayoría desde Gambia",
-      "date": "Tue, 29 Dec 2026 10:19:21 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/E7RPMLJGR5L5RL2GLYG4MW4R7E.jpg?auth=2ec29abc08e9630a1880cf019ce07606718c0844b7f316020e327ffbf0732335"
     },
     {
       "title": "La nave del Estado cambia de tripulación",
@@ -55,6 +55,20 @@
       "desc": "Este debate a cuatro era, en realidad, un debate a dos en términos de ancho de banda ideológica",
       "date": "Thu, 26 Nov 2026 23:10:07 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
+    },
+    {
+      "title": "El Supremo rechaza el recurso de Vox y valida la victoria del PSOE en Melilla el 29-N",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html",
+      "desc": "La Sala de lo Contencioso descarta que un resultado contrario al esperado sea un indicio de ‘pucherazo’ electoral",
+      "date": "Tue, 29 Dec 2026 10:09:10 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a"
+    },
+    {
+      "title": "La ONG Caminando Fronteras denuncia que en 2026 han muerto 5.375 personas tratando de llegar a España",
+      "link": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html",
+      "desc": "La ruta hacia Canarias es la más mortífera, con 3.893 víctimas, la mayoría desde Gambia",
+      "date": "Tue, 29 Dec 2026 10:19:21 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/E7RPMLJGR5L5RL2GLYG4MW4R7E.jpg?auth=2ec29abc08e9630a1880cf019ce07606718c0844b7f316020e327ffbf0732335"
     },
     {
       "title": "El apoyo sin fisuras al ataque a Cuba distancia a Abascal de sus socios de la ultraderecha europea",
@@ -118,21 +132,7 @@
       "desc": "Los partidos de la izquierda observan un interés del próximo Gobierno en reactivar conflictos con los nacionalistas",
       "date": "Mon, 28 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://imagenes.elpais.com/resizer/v2/6WTFEEH4SJKZ5BVADHJIUSMDDU.jpg?auth=4334f7a1ef289d8e959aefa15c343c87da6899ad00ca42f19c92afead0d58d85"
-    },
-    {
-      "title": "La Audiencia Nacional avala investigar a Zarrías por poner su empresa al servicio de la trama de Leire Díez",
-      "link": "https://elpais.com/espana/2026-12-28/la-audiencia-nacional-avala-investigar-a-zarrias-por-poner-su-empresa-al-servicio-de-la-trama-de-leire-diez.html",
-      "desc": "Los magistrados rechazan el recurso del exdirigente del PSOE andaluz, al que le consideran “al tanto” de las maniobras de la red contra jueces, fiscales y la UCO",
-      "date": "Mon, 28 Dec 2026 14:44:23 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/KX3MS7TWGBINDPU3ANDBWFLXPU.jpg?auth=f922109d571e649666b863559734c6a6af576d6838f46de0eb33e988eaac637b"
-    },
-    {
-      "title": "“Me encantaría ser escolta del Rey”",
-      "link": "https://elpais.com/espana/2026-12-28/me-encantaria-ser-escolta-del-rey.html",
-      "desc": "La Escuela de Tráfico de la Guardia Civil en Mérida forma a los motoristas y a los agentes de Atestados. El centro cuenta con más de 860 vehículos para hacer prácticas dentro y fuera del recinto docente",
-      "date": "Mon, 28 Dec 2026 04:30:01 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/LT7LSAXO6NBXXISSA4HTITJJZA.jpg?auth=f50f1a865f6352c9bb5c05d49fb9a0a1e8e5a72a197f905b4038134df66837d3"
     }
   ],
-  "fetchedAt": 1798589593917
+  "fetchedAt": 1798614058114
 }
