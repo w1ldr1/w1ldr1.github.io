@@ -57,6 +57,13 @@
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243013_011924_video_1800.mp4"
     },
     {
+      "title": "El arzobispo de Oviedo lanza un último mensaje del año apoyando al próximo Gobierno: “Dibuja un necesario nuevo horizonte”",
+      "link": "https://elpais.com/espana/2026-12-31/el-arzobispo-de-oviedo-lanza-un-ultimo-mensaje-del-ano-apoyando-al-proximo-gobierno-dibuja-un-necesario-nuevo-horizonte.html",
+      "desc": "Jesús Sanz publica en X sus críticas más relevantes: “Termina 2026 con 115 fallecidos en accidentes de tren, 52 mujeres asesinadas por sus parejas, Ceuta secuestrada”",
+      "date": "Thu, 31 Dec 2026 14:26:05 GMT",
+      "imgUrl": "https://imagenes.elpais.com/resizer/v2/RAE2XPRQOJAABDY3WVXQGWAQSY.jpg?auth=8adddc62f85cdc45055b3abf5afd1fba68e627f8f00e2a260bdc250e223b6471"
+    },
+    {
       "title": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
       "link": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
       "desc": "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio",
@@ -125,14 +132,7 @@
       "desc": "El líder de Vox se alinea con Milei y De la Espriella frente a Le Pen o Meloni",
       "date": "Tue, 29 Dec 2026 04:30:01 GMT",
       "imgUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261229/1253932_120441_video_1800.mp4"
-    },
-    {
-      "title": "El PSOE pide al Supremo que impute a otros tres empresarios por financiar ilegalmente al partido de Alvise",
-      "link": "https://elpais.com/espana/2026-12-29/el-psoe-pide-al-supremo-que-impute-a-otros-tres-empresarios-por-financiar-ilegalmente-al-partido-de-alvise.html",
-      "desc": "Los socialistas reclaman la citación como investigados de supuestos financiadores de Se Acabó la Fiesta y que comparezcan como testigos dos eurodiputados",
-      "date": "Tue, 29 Dec 2026 14:28:41 GMT",
-      "imgUrl": "https://imagenes.elpais.com/resizer/v2/2PWXB3Q7VBHMNGTAFGJR2L7AEI.jpg?auth=dc06ece2400ba29ae86e4b54a3260ce7aaf33d572e59e7b840ab74fdc5bb4898"
     }
   ],
-  "fetchedAt": 1798739048547
+  "fetchedAt": 1798758909828
 }
